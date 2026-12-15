@@ -1,0 +1,8 @@
+-r requirements.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+nltk==3.10.4
+jupyter-client==8.10.0
+ipykernel==7.4.0
+nbconvert==7.17.2
+notebook
