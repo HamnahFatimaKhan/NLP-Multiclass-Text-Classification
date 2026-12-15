@@ -1,0 +1,4 @@
+Min notes per class,Classes,Notes,CV accuracy,CV macro F1
+80,7,1248,0.9655,0.9649
+60,9,1384,0.9552,0.9453
+40,11,1475,0.9444,0.93

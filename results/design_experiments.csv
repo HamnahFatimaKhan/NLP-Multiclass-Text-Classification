@@ -1,0 +1,5 @@
+Variant,CV macro F1,Std
+"TF-IDF, words + bigrams (chosen)",0.9559,0.0169
+"TF-IDF, single words",0.9562,0.0181
+"CountVectorizer, words + bigrams",0.9396,0.0126
+TF-IDF + Porter stemming,0.9564,0.0141

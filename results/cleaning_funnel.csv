@@ -1,0 +1,8 @@
+Step,Records
+Raw rows,4999
+Rows with text,4966
+Unique transcriptions,2357
+Exactly one specialty label,1699
+At least 20 words,1679
+In classes with >= 80 notes,1248
+After near-duplicate removal,1242

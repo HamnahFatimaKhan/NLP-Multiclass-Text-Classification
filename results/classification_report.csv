@@ -1,0 +1,11 @@
+class,precision,recall,f1-score,support
+Cardiovascular / Pulmonary,0.9429,0.9565,0.9496,69.0
+ENT - Otolaryngology,1.0,1.0,1.0,17.0
+Gastroenterology,0.8947,0.8947,0.8947,38.0
+Neurology,0.96,0.96,0.96,25.0
+Obstetrics / Gynecology,0.9643,0.9643,0.9643,28.0
+Orthopedic,1.0,1.0,1.0,45.0
+Urology,0.9615,0.9259,0.9434,27.0
+accuracy,,,0.9558,249.0
+macro avg,0.9605,0.9574,0.9589,249.0
+weighted avg,0.9559,0.9558,0.9558,249.0

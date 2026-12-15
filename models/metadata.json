@@ -1,0 +1,134 @@
+{
+  "model_name": "Linear SVM (calibrated)",
+  "best_params": {
+    "estimator__C": 1
+  },
+  "classes": [
+    "Cardiovascular / Pulmonary",
+    "ENT - Otolaryngology",
+    "Gastroenterology",
+    "Neurology",
+    "Obstetrics / Gynecology",
+    "Orthopedic",
+    "Urology"
+  ],
+  "n_raw_rows": 4999,
+  "n_samples": 1242,
+  "n_train": 993,
+  "n_test": 249,
+  "class_counts": {
+    "Cardiovascular / Pulmonary": 346,
+    "Orthopedic": 223,
+    "Gastroenterology": 188,
+    "Obstetrics / Gynecology": 140,
+    "Urology": 134,
+    "Neurology": 125,
+    "ENT - Otolaryngology": 86
+  },
+  "metrics": {
+    "accuracy": 0.9558232931726908,
+    "precision_macro": 0.9604883086837974,
+    "recall_macro": 0.957352888778191,
+    "f1_macro": 0.9588655815108366,
+    "f1_weighted": 0.9558107548968781,
+    "cv_f1_macro": 0.9546161785327201,
+    "f1_macro_ci95": [
+      0.9321367522840036,
+      0.9803769275039163
+    ]
+  },
+  "vocabulary_size": 20000,
+  "top_terms": {
+    "Cardiovascular / Pulmonary": [
+      "chest",
+      "left",
+      "artery",
+      "patient",
+      "coronary",
+      "right",
+      "heart",
+      "no",
+      "ventricular",
+      "normal"
+    ],
+    "ENT - Otolaryngology": [
+      "ear",
+      "nasal",
+      "adenoid",
+      "middle ear",
+      "patient",
+      "tube",
+      "tonsil",
+      "otitis",
+      "otitis media",
+      "media"
+    ],
+    "Gastroenterology": [
+      "procedure",
+      "colon",
+      "patient",
+      "scope",
+      "esophagus",
+      "normal",
+      "colonoscopy",
+      "stomach",
+      "no",
+      "cecum"
+    ],
+    "Neurology": [
+      "exam",
+      "unremarkable",
+      "not",
+      "gait",
+      "brain",
+      "no",
+      "mri",
+      "right",
+      "left",
+      "reflexes"
+    ],
+    "Obstetrics / Gynecology": [
+      "uterus",
+      "cervix",
+      "uterine",
+      "vaginal",
+      "cm",
+      "fetal",
+      "pregnancy",
+      "delivery",
+      "patient",
+      "pelvic"
+    ],
+    "Orthopedic": [
+      "patient",
+      "tourniquet",
+      "knee",
+      "right",
+      "joint",
+      "fracture",
+      "pain",
+      "extremity",
+      "medial",
+      "placed"
+    ],
+    "Urology": [
+      "bladder",
+      "prostate",
+      "patient",
+      "procedure",
+      "urethra",
+      "penis",
+      "no",
+      "cystoscopy",
+      "placed",
+      "scrotal"
+    ]
+  },
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "joblib": "1.6.0"
+  }
+}
