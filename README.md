@@ -201,39 +201,12 @@ The TF-IDF vectorizer is saved **inside** `best_model.joblib` as part of one pip
 
 ---
 
-## Run locally
-
-```bash
-git clone https://github.com/HamnahFatimaKhan/NLP-Multiclass-Text-Classification.git
-cd NLP-Multiclass-Text-Classification
-pip install -r requirements.txt        # Python 3.12 recommended
-streamlit run app.py
-```
-
-**Reproduce the training:**
-
-```bash
-pip install -r requirements-notebook.txt
-jupyter notebook NLP_Multiclass_Text_Classification.ipynb    # Restart kernel and Run All (about 3 minutes)
-```
-
-**Google Colab:** upload the notebook and choose *Runtime → Run all*. It downloads the dataset by itself and checks its fingerprint. The notebook was tested in standard Jupyter; Colab was not tested.
-
-> The saved model must be loaded with the same scikit-learn version it was created with (see `models/metadata.json`). Only load `.joblib` files you trust.
-
----
-
 ## Deployment
 
 The app is deployed on **Streamlit Community Cloud** from the `main` branch with `app.py` as the entry point and Python 3.12.
 
 **Live link:** <https://medical-specialty.streamlit.app/>
 
-To deploy your own copy:
-1. Fork or upload this repository to GitHub (public).
-2. Sign in at <https://share.streamlit.io> with GitHub and click **Create app**.
-3. Select the repository, branch `main` and main file `app.py`.
-4. In **Advanced settings** choose Python 3.12, then click **Deploy**.
 
 More detail and troubleshooting: `docs/DEPLOYMENT.md`.
 
